@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updated": "2026-11-26T05:16:33.212Z",
+  "version": 18,
+  "updated": "2026-12-01T04:29:30.697Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -31,6 +31,26 @@
       "note": "",
       "joined": "2026-11-25",
       "id": "p_cx0c3t1"
+    },
+    {
+      "name": "Andrew Vu",
+      "school": "UT Austin",
+      "gradYear": 2029,
+      "cohort": "",
+      "track": "",
+      "note": "",
+      "joined": "2026-11-30",
+      "id": "p_mv48qbd"
+    },
+    {
+      "name": "Ben Lavie",
+      "school": "UT Austin",
+      "gradYear": 2029,
+      "cohort": "",
+      "track": "",
+      "note": "",
+      "joined": "2026-11-30",
+      "id": "p_gixfoe5"
     }
   ],
   "mocks": [
@@ -606,6 +626,181 @@
       "id": "m_30vzazu",
       "loggedAt": "2026-11-25T23:04:48.100Z",
       "editedAt": "2026-11-25T23:16:29.386Z"
+    },
+    {
+      "participantId": "p_mv48qbd",
+      "date": "2026-11-30",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q01",
+          "text": "Walk me through the income statement",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q084",
+          "text": "What's a DTL, and what creates one?",
+          "competency": "accounting",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q087",
+          "text": "Explain the treasury stock method.",
+          "competency": "accounting",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q295",
+          "text": "Accounts payable increase by 10. Walk me through all three statements.",
+          "competency": "accounting",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q093",
+          "text": "What's CAPM?",
+          "competency": "corpfin",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q100",
+          "text": "What's the optimal capital structure?",
+          "competency": "corpfin",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q151",
+          "text": "What's a covenant, and what does it protect?",
+          "competency": "bonds",
+          "difficulty": "H",
+          "score": 0
+        },
+        {
+          "questionId": "q391",
+          "text": "What's mezzanine debt?",
+          "competency": "bonds",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q148",
+          "text": "What's duration?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 2.5
+        },
+        {
+          "questionId": "q182",
+          "text": "What's a cash sweep?",
+          "competency": "lbo",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q160",
+          "text": "All-cash, all-stock, or mixed - which is most likely accretive?",
+          "competency": "mna",
+          "difficulty": "H",
+          "score": 7.5
+        },
+        {
+          "questionId": "q247",
+          "text": "Acquirer has 100M shares at $20 and $100M net income. Target has 50M shares at $20 and $50M net income. Funded 60% stock, 40% debt at 10%, 25% tax rate, no synergies. Accretion or dilution?",
+          "competency": "mna",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q256",
+          "text": "Terminal value is 80% of your DCF value. Is that a problem?",
+          "competency": "dcf",
+          "difficulty": "H",
+          "score": 10
+        }
+      ],
+      "id": "m_dsamks0",
+      "loggedAt": "2026-11-30T20:30:02.775Z",
+      "editedAt": "2026-11-30T21:35:44.920Z"
+    },
+    {
+      "participantId": "p_gixfoe5",
+      "date": "2026-11-30",
+      "coach": "Andrew Vu",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q05",
+          "text": "Which statement is most important, and why?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q061",
+          "text": "What are accounts payable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q068",
+          "text": "Where do dividends show up?",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q085",
+          "text": "How do you spot earnings quality problems in a filing?",
+          "competency": "accounting",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q096",
+          "text": "What's levered versus unlevered beta, and why unlever it?",
+          "competency": "corpfin",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q38",
+          "text": "Walk me through an LBO",
+          "competency": "lbo",
+          "difficulty": "H",
+          "score": 2.5
+        },
+        {
+          "questionId": "q39",
+          "text": "What makes a good LBO candidate?",
+          "competency": "lbo",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q180",
+          "text": "What's a dividend recap?",
+          "competency": "lbo",
+          "difficulty": "H",
+          "score": 0
+        }
+      ],
+      "id": "m_nryf5jh",
+      "loggedAt": "2026-11-30T20:44:52.498Z",
+      "editedAt": "2026-11-30T21:35:30.997Z"
     }
-  ]
+  ],
+  "deleted": {
+    "mocks": [],
+    "participants": []
+  }
 }
