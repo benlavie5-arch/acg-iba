@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "updated": "2026-12-01T04:30:18.489Z",
+  "version": 21,
+  "updated": "2026-12-03T19:44:15.132Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -51,6 +51,16 @@
       "note": "",
       "joined": "2026-11-30",
       "id": "p_gixfoe5"
+    },
+    {
+      "name": "Zain",
+      "school": "UTSA",
+      "gradYear": 2029,
+      "cohort": "",
+      "track": "",
+      "note": "",
+      "joined": "2026-12-03",
+      "id": "p_3etls23"
     }
   ],
   "mocks": [
@@ -797,6 +807,158 @@
       "id": "m_nryf5jh",
       "loggedAt": "2026-11-30T20:44:52.498Z",
       "editedAt": "2026-11-30T21:35:30.997Z"
+    },
+    {
+      "participantId": "p_3etls23",
+      "date": "2026-12-03",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q01",
+          "text": "Walk me through the income statement",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q02",
+          "text": "Walk me through the three statements",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q09",
+          "text": "What are accounts receivable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q287",
+          "text": "When is revenue recognized?",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 2.5
+        },
+        {
+          "questionId": "q297",
+          "text": "What's a DTA, and what creates one?",
+          "competency": "accounting",
+          "difficulty": "H",
+          "score": 2.5
+        },
+        {
+          "questionId": "q16",
+          "text": "What's the formula for present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 0
+        },
+        {
+          "questionId": "q17",
+          "text": "What's net present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 0
+        },
+        {
+          "questionId": "q089",
+          "text": "What's a discount rate, in plain terms?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 0
+        },
+        {
+          "questionId": "q34",
+          "text": "What's the difference between a bond and a loan?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q146",
+          "text": "What's yield to maturity?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q23",
+          "text": "What's a DCF?",
+          "competency": "dcf",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q105",
+          "text": "Walk me through the steps of a DCF.",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q119",
+          "text": "What's enterprise value?",
+          "competency": "ev",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q30",
+          "text": "Bridge equity value to enterprise value",
+          "competency": "ev",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q202",
+          "text": "I don't think you actually want banking. Convince me.",
+          "competency": "speaking",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q205",
+          "text": "Brainteaser: 100 balls, 50 white and 50 black, and two buckets. You choose how to split them. A bucket is then picked at random and one ball drawn. How do you split them to maximise the chance of drawing white, and what is that probability?",
+          "competency": "puzzles",
+          "difficulty": "M",
+          "score": 2.5
+        },
+        {
+          "questionId": "q25",
+          "text": "What's the discount rate?",
+          "competency": "dcf",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q104",
+          "text": "Why do we discount future cash flows?",
+          "competency": "dcf",
+          "difficulty": "E",
+          "score": 2.5
+        }
+      ],
+      "id": "m_wcild90",
+      "loggedAt": "2026-12-03T19:33:15.793Z",
+      "editedAt": "2026-12-03T19:35:44.689Z"
     }
   ],
   "deleted": {
