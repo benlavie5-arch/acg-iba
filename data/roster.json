@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "updated": "2026-12-05T19:59:09.256Z",
+  "version": 24,
+  "updated": "2026-12-05T21:01:05.830Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -1075,6 +1075,164 @@
       ],
       "id": "m_60198c1",
       "loggedAt": "2026-12-05T19:58:51.540Z"
+    },
+    {
+      "participantId": "p_abraham",
+      "date": "2026-12-05",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q186",
+          "text": "Why investment banking and not something else in finance?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q04",
+          "text": "What's the balance sheet?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q09",
+          "text": "What are accounts receivable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q01",
+          "text": "Walk me through the income statement",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q266",
+          "text": "What's SG&A?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q303",
+          "text": "How does foreign currency translation affect the statements?",
+          "competency": "accounting",
+          "difficulty": "H",
+          "score": 2.5
+        },
+        {
+          "questionId": "q16",
+          "text": "What's the formula for present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 0
+        },
+        {
+          "questionId": "q088",
+          "text": "What's the time value of money?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q313",
+          "text": "Would you rather have a dollar today or a dollar next year?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q148",
+          "text": "What's duration?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 0
+        },
+        {
+          "questionId": "q377",
+          "text": "Who gets paid first, debt or equity?",
+          "competency": "bonds",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q23",
+          "text": "What's a DCF?",
+          "competency": "dcf",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q106",
+          "text": "What's levered versus unlevered free cash flow?",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q256",
+          "text": "Terminal value is 80% of your DCF value. Is that a problem?",
+          "competency": "dcf",
+          "difficulty": "H",
+          "score": 0
+        },
+        {
+          "questionId": "q30",
+          "text": "Bridge equity value to enterprise value",
+          "competency": "ev",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q499",
+          "text": "Give me five more items that belong in the enterprise value bridge",
+          "competency": "ev",
+          "difficulty": "H",
+          "score": 0
+        },
+        {
+          "questionId": "q40",
+          "text": "What are the main valuation methodologies?",
+          "competency": "valuation",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q128",
+          "text": "How do you value a company?",
+          "competency": "valuation",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q472",
+          "text": "What does the Fed actually do?",
+          "competency": "market",
+          "difficulty": "E",
+          "score": 7.5
+        }
+      ],
+      "id": "m_20mith7",
+      "loggedAt": "2026-12-05T21:00:56.563Z"
     }
   ],
   "deleted": {
