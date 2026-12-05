@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "updated": "2026-12-03T19:44:50.993Z",
+  "version": 23,
+  "updated": "2026-12-05T19:59:09.256Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -959,6 +959,122 @@
       "id": "m_wcild90",
       "loggedAt": "2026-12-03T19:33:15.793Z",
       "editedAt": "2026-12-03T19:35:44.689Z"
+    },
+    {
+      "participantId": "p_cx0c3t1",
+      "date": "2026-12-05",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q186",
+          "text": "Why investment banking and not something else in finance?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q01",
+          "text": "Walk me through the income statement",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q03",
+          "text": "What's the cash flow statement?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q04",
+          "text": "What's the balance sheet?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q069",
+          "text": "What's deferred revenue, and why is it a liability?",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q075",
+          "text": "Inventory increases by 10, bought in cash. Walk me through it.",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q23",
+          "text": "What's a DCF?",
+          "competency": "dcf",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q333",
+          "text": "What's a stub period?",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 0
+        },
+        {
+          "questionId": "q24",
+          "text": "What's unlevered free cash flow?",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q256",
+          "text": "Terminal value is 80% of your DCF value. Is that a problem?",
+          "competency": "dcf",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q30",
+          "text": "Bridge equity value to enterprise value",
+          "competency": "ev",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q499",
+          "text": "Give me five more items that belong in the enterprise value bridge",
+          "competency": "ev",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q246",
+          "text": "Acquirer P/E is 12x. Target P/E is 18x. All-stock. What happens to EPS?",
+          "competency": "mna",
+          "difficulty": "M",
+          "score": 7.5
+        }
+      ],
+      "id": "m_60198c1",
+      "loggedAt": "2026-12-05T19:58:51.540Z"
     }
   ],
   "deleted": {
