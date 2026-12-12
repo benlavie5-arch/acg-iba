@@ -1,6 +1,6 @@
 {
-  "version": 24,
-  "updated": "2026-12-05T21:01:05.830Z",
+  "version": 25,
+  "updated": "2026-12-12T20:56:56.033Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -1233,6 +1233,136 @@
       ],
       "id": "m_20mith7",
       "loggedAt": "2026-12-05T21:00:56.563Z"
+    },
+    {
+      "participantId": "p_abraham",
+      "date": "2026-12-12",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q10",
+          "text": "Accrual basis vs cash basis",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q062",
+          "text": "What's inventory?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q061",
+          "text": "What are accounts payable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q09",
+          "text": "What are accounts receivable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q269",
+          "text": "What's a prepaid expense?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q069",
+          "text": "What's deferred revenue, and why is it a liability?",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q084",
+          "text": "What's a DTL, and what creates one?",
+          "competency": "accounting",
+          "difficulty": "H",
+          "score": 2.5
+        },
+        {
+          "questionId": "q16",
+          "text": "What's the formula for present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q17",
+          "text": "What's net present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q088",
+          "text": "What's the time value of money?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q093",
+          "text": "What's CAPM?",
+          "competency": "corpfin",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q145",
+          "text": "What's par value?",
+          "competency": "bonds",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q171",
+          "text": "What's a leveraged buyout?",
+          "competency": "lbo",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q105",
+          "text": "Walk me through the steps of a DCF.",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q24",
+          "text": "What's unlevered free cash flow?",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 7.5
+        }
+      ],
+      "id": "m_sxj9ll2",
+      "loggedAt": "2026-12-12T20:56:47.872Z"
     }
   ],
   "deleted": {
