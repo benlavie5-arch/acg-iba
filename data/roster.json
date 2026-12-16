@@ -1,6 +1,6 @@
 {
-  "version": 26,
-  "updated": "2026-12-12T21:00:36.068Z",
+  "version": 27,
+  "updated": "2026-12-16T23:58:03.974Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -1363,6 +1363,115 @@
       ],
       "id": "m_sxj9ll2",
       "loggedAt": "2026-12-12T20:56:47.872Z"
+    },
+    {
+      "participantId": "p_yahil",
+      "date": "2026-12-16",
+      "coach": "Andrew Vu",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q444",
+          "text": "Tell me about a time you managed competing deadlines.",
+          "competency": "stories",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q01",
+          "text": "Walk me through the income statement",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q03",
+          "text": "What's the cash flow statement?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q058",
+          "text": "What's gross profit?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q11",
+          "text": "What's depreciation?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q062",
+          "text": "What's inventory?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q061",
+          "text": "What are accounts payable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q069",
+          "text": "What's deferred revenue, and why is it a liability?",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q16",
+          "text": "What's the formula for present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q17",
+          "text": "What's net present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q51",
+          "text": "CPI or PCE - which matters more, and why?",
+          "competency": "market",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q472",
+          "text": "What does the Fed actually do?",
+          "competency": "market",
+          "difficulty": "E",
+          "score": 5
+        }
+      ],
+      "id": "m_db4fctw",
+      "loggedAt": "2026-12-16T23:57:45.538Z"
     }
   ],
   "deleted": {
