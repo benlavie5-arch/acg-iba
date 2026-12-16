@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updated": "2026-12-16T23:58:03.974Z",
+  "version": 28,
+  "updated": "2026-12-16T23:58:28.603Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -1365,9 +1365,9 @@
       "loggedAt": "2026-12-12T20:56:47.872Z"
     },
     {
-      "participantId": "p_yahil",
+      "participantId": "p_cx0c3t1",
       "date": "2026-12-16",
-      "coach": "Andrew Vu",
+      "coach": "Ben Lavie",
       "type": "Full mock",
       "notes": "",
       "answers": [
@@ -1471,7 +1471,8 @@
         }
       ],
       "id": "m_db4fctw",
-      "loggedAt": "2026-12-16T23:57:45.538Z"
+      "loggedAt": "2026-12-16T23:57:45.538Z",
+      "editedAt": "2026-12-16T23:58:24.078Z"
     }
   ],
   "deleted": {
