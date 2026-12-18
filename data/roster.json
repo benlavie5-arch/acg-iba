@@ -1,6 +1,6 @@
 {
-  "version": 29,
-  "updated": "2026-12-16T23:58:44.756Z",
+  "version": 30,
+  "updated": "2026-12-18T22:03:24.695Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -1473,6 +1473,136 @@
       "id": "m_db4fctw",
       "loggedAt": "2026-12-16T23:57:45.538Z",
       "editedAt": "2026-12-16T23:58:24.078Z"
+    },
+    {
+      "participantId": "p_yahil",
+      "date": "2026-12-18",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q452",
+          "text": "What's a book or article that changed how you think?",
+          "competency": "stories",
+          "difficulty": "M",
+          "score": 2.5
+        },
+        {
+          "questionId": "q09",
+          "text": "What are accounts receivable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q062",
+          "text": "What's inventory?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q261",
+          "text": "What's an asset?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q263",
+          "text": "What's shareholders' equity made up of?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q264",
+          "text": "What's retained earnings?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q290",
+          "text": "Accrued expenses rise by 10. Walk me through it.",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q269",
+          "text": "What's a prepaid expense?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q294",
+          "text": "Deferred revenue of 20 is collected. Walk me through it.",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q16",
+          "text": "What's the formula for present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 0
+        },
+        {
+          "questionId": "q102",
+          "text": "Why do companies buy back stock?",
+          "competency": "corpfin",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q34",
+          "text": "What's the difference between a bond and a loan?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q153",
+          "text": "Walk me through the capital structure in a bankruptcy.",
+          "competency": "bonds",
+          "difficulty": "H",
+          "score": 2.5
+        },
+        {
+          "questionId": "q112",
+          "text": "What's terminal value, and why does it matter so much?",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q255",
+          "text": "Cash flow of $100 growing at 3%, discount rate 8%. What's the terminal value?",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 7.5
+        }
+      ],
+      "id": "m_kbess3u",
+      "loggedAt": "2026-12-18T22:03:21.044Z"
     }
   ],
   "deleted": {
