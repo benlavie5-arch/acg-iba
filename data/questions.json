@@ -3022,6 +3022,18 @@
       "text": "What's the income statement?",
       "competency": "accounting",
       "difficulty": "E"
+    },
+    {
+      "id": "q501",
+      "text": "What percent is 3 out of 40?",
+      "competency": "puzzles",
+      "difficulty": "E"
+    },
+    {
+      "id": "q502",
+      "text": "A subscription company collects $10 upfront for a service it has not provided yet and has not started. Walk me through the three statements on day one.",
+      "competency": "accounting",
+      "difficulty": "M"
     }
   ]
 }
