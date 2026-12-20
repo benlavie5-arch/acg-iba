@@ -3034,6 +3034,12 @@
       "text": "A subscription company collects $10 upfront for a service it has not provided yet and has not started. Walk me through the three statements on day one.",
       "competency": "accounting",
       "difficulty": "M"
+    },
+    {
+      "id": "q503",
+      "text": "A client asks how you would value their company. Walk them through how you'd approach it.",
+      "competency": "valuation",
+      "difficulty": "M"
     }
   ]
 }
