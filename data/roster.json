@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "updated": "2026-12-18T22:03:28.712Z",
+  "version": 32,
+  "updated": "2026-12-20T22:01:31.330Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -1603,6 +1603,101 @@
       ],
       "id": "m_kbess3u",
       "loggedAt": "2026-12-18T22:03:21.044Z"
+    },
+    {
+      "participantId": "p_abraham",
+      "date": "2026-12-20",
+      "coach": "Andrew Vu",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q444",
+          "text": "Tell me about a time you managed competing deadlines.",
+          "competency": "stories",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q11",
+          "text": "What's depreciation?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q09",
+          "text": "What are accounts receivable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q061",
+          "text": "What are accounts payable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q062",
+          "text": "What's inventory?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q01",
+          "text": "Walk me through the income statement",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q290",
+          "text": "Accrued expenses rise by 10. Walk me through it.",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q143",
+          "text": "What's a bond?",
+          "competency": "bonds",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q377",
+          "text": "Who gets paid first, debt or equity?",
+          "competency": "bonds",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q378",
+          "text": "What's a revolver?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 0
+        }
+      ],
+      "id": "m_re49tt5",
+      "loggedAt": "2026-12-20T22:00:51.480Z"
     }
   ],
   "deleted": {
