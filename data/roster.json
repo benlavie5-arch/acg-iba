@@ -1,6 +1,6 @@
 {
-  "version": 34,
-  "updated": "2026-12-20T22:13:00.247Z",
+  "version": 35,
+  "updated": "2026-12-23T17:38:27.403Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -1607,7 +1607,7 @@
     {
       "participantId": "p_abraham",
       "date": "2026-12-20",
-      "coach": "Andrew Vu",
+      "coach": "Ben Lavie",
       "type": "Full mock",
       "notes": "",
       "answers": [
@@ -1719,7 +1719,214 @@
       ],
       "id": "m_re49tt5",
       "loggedAt": "2026-12-20T22:00:51.480Z",
-      "editedAt": "2026-12-20T22:12:53.665Z"
+      "editedAt": "2026-12-20T22:13:41.648Z"
+    },
+    {
+      "participantId": "p_3etls23",
+      "date": "2026-12-23",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q43",
+          "text": "Why banking?",
+          "competency": "stories",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q453",
+          "text": "Why should we take you over someone from a target school?",
+          "competency": "stories",
+          "difficulty": "H",
+          "score": 7.5
+        },
+        {
+          "questionId": "q01",
+          "text": "Walk me through the income statement",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q04",
+          "text": "What's the balance sheet?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q09",
+          "text": "What are accounts receivable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q062",
+          "text": "What's inventory?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q061",
+          "text": "What are accounts payable?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q058",
+          "text": "What's gross profit?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q10",
+          "text": "Accrual basis vs cash basis",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q268",
+          "text": "What's an accrued expense?",
+          "competency": "accounting",
+          "difficulty": "E",
+          "score": 5
+        },
+        {
+          "questionId": "q13",
+          "text": "Depreciation increases by 10 - walk me through it",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q290",
+          "text": "Accrued expenses rise by 10. Walk me through it.",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q502",
+          "text": "A subscription company collects $10 upfront for a service it has not provided yet and has not started. Walk me through the three statements on day one.",
+          "competency": "accounting",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q16",
+          "text": "What's the formula for present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q17",
+          "text": "What's net present value?",
+          "competency": "corpfin",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q18",
+          "text": "How do you calculate WACC?",
+          "competency": "corpfin",
+          "difficulty": "M",
+          "score": 7.5
+        },
+        {
+          "questionId": "q319",
+          "text": "What's the tax shield on debt worth?",
+          "competency": "corpfin",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q143",
+          "text": "What's a bond?",
+          "competency": "bonds",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q383",
+          "text": "What's PIK interest?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 0
+        },
+        {
+          "questionId": "q23",
+          "text": "What's a DCF?",
+          "competency": "dcf",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q344",
+          "text": "Which has more impact on a DCF: WACC or terminal growth?",
+          "competency": "dcf",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q256",
+          "text": "Terminal value is 80% of your DCF value. Is that a problem?",
+          "competency": "dcf",
+          "difficulty": "H",
+          "score": 10
+        },
+        {
+          "questionId": "q30",
+          "text": "Bridge equity value to enterprise value",
+          "competency": "ev",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q499",
+          "text": "Give me five more items that belong in the enterprise value bridge",
+          "competency": "ev",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q31",
+          "text": "Why do you add non-controlling interest?",
+          "competency": "ev",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q503",
+          "text": "A client asks how you would value their company. Walk them through how you'd approach it.",
+          "competency": "valuation",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q51",
+          "text": "CPI or PCE - which matters more, and why?",
+          "competency": "market",
+          "difficulty": "M",
+          "score": 10
+        }
+      ],
+      "id": "m_0hddd02",
+      "loggedAt": "2026-12-23T17:38:18.762Z"
     }
   ],
   "deleted": {
