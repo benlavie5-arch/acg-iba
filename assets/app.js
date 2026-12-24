@@ -18,25 +18,27 @@
 
    Technical sub-weights total exactly 100, so no normalisation is in play.  --------- */
 const MODEL = {
-  interview: {
-    label: "Technical & Behavioral",
-    weight: 80,
-    /* The old Technical (40%) and Behavioral (40%) pillars merged into one
-       80% pillar. Each competency keeps the exact overall weight it had
-       before the merge (old sub-weight x old pillar-weight / 80), so a
-       fully-scored member's overall is unchanged. Sub-weights sum to 100. */
+  technical: {
+    label: "Technical",
+    weight: 40,
     subs: {
-      accounting:   { label:"Accounting",            weight:15   },
-      corpfin:      { label:"Corporate Finance",     weight:5    },
-      bonds:        { label:"Bonds / Fixed Income",  weight:2.5  },
-      lbo:          { label:"LBO",                   weight:5    },
-      mna:          { label:"M&A",                   weight:7.5  },
-      dcf:          { label:"DCF",                   weight:5    },
-      ev:           { label:"Enterprise Value",      weight:5    },
-      valuation:    { label:"Valuation",             weight:5    },
-      speaking:     { label:"Speaking / Delivery",   weight:22.5 },
-      stories:      { label:"Prep & Stories",        weight:22.5 },
-      puzzles:      { label:"Puzzles / Brainteasers",weight:5    }
+      accounting:   { label:"Accounting",          weight:30 },
+      corpfin:      { label:"Corporate Finance",   weight:10 },
+      bonds:        { label:"Bonds / Fixed Income",weight:5  },
+      lbo:          { label:"LBO",                 weight:10 },
+      mna:          { label:"M&A",                 weight:15 },
+      dcf:          { label:"DCF",                 weight:10 },
+      ev:           { label:"Enterprise Value",    weight:10 },
+      valuation:    { label:"Valuation",           weight:10 }
+    }
+  },
+  behavioral: {
+    label: "Behavioral",
+    weight: 40,
+    subs: {
+      speaking:     { label:"Speaking / Delivery", weight:45 },
+      stories:      { label:"Prep & Stories",      weight:45 },
+      puzzles:      { label:"Puzzles / Brainteasers", weight:10 }
     }
   },
   market: {
