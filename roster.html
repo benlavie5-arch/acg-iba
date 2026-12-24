@@ -74,8 +74,7 @@
             <th style="width:52px">#</th>
             <th>Member</th>
             <th style="width:92px">Overall</th>
-            <th style="width:140px" class="hidesm">Technical</th>
-            <th style="width:140px" class="hidesm">Behavioral</th>
+            <th style="width:170px" class="hidesm">Technical &amp; Behavioral</th>
             <th style="width:140px" class="hidesm">Markets</th>
             <th style="width:72px" class="hidesm">Mocks</th>
             <th style="width:78px">Trend</th>
@@ -124,7 +123,7 @@
       <h2>What gets scored.</h2>
       <p class="lede">Overall is a 1&ndash;10 composite of three pillars. Only competencies that have actually been tested count toward a score.</p>
     </div>
-    <div class="grid g3" id="modelCards"></div>
+    <div class="grid g2" id="modelCards"></div>
   </div>
 </section>
 
@@ -252,8 +251,7 @@ function renderBoard(){
         <td><div class="namecell"><div class="avatar">${initials(p.name)}</div>
             <div><b>${esc(p.name)}</b><em>${[p.school,p.cohort].filter(Boolean).map(esc).join(" &middot; ")}</em></div></div></td>
         <td><span class="score ${scoreClass(r.overall)}">${fmtScore(r.overall)}</span></td>
-        <td class="hidesm">${cell("technical")}</td>
-        <td class="hidesm">${cell("behavioral")}</td>
+        <td class="hidesm">${cell("interview")}</td>
         <td class="hidesm">${cell("market")}</td>
         <td class="hidesm">${r.mockCount}</td>
         <td>${tr}</td>
