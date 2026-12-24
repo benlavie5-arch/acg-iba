@@ -36,8 +36,7 @@ const MODEL = {
     label: "Behavioral",
     weight: 40,
     subs: {
-      speaking:     { label:"Speaking / Delivery", weight:45 },
-      stories:      { label:"Prep & Stories",      weight:45 },
+      behavioral:   { label:"Behavioral",             weight:90 },
       puzzles:      { label:"Puzzles / Brainteasers", weight:10 }
     }
   },
@@ -106,7 +105,7 @@ const BANK = { questions: [], loaded:false,
   },
   byCompetency(){
     const out={};
-    this.questions.forEach(q=>{ (out[q.competency] = out[q.competency]||[]).push(q); });
+    this.questions.forEach(q=>{ const c=normComp(q.competency); (out[c] = out[c]||[]).push(q); });
     return out;
   },
   get(id){ return this.questions.find(q=>q.id===id); }
@@ -413,6 +412,12 @@ function decayedMean(values){
    Each answer is weighted by answerWeight, then averaged.
    Old format (m.scores = {competency: number}) is still read, unweighted,
    so mocks logged before the question bank existed keep working. */
+/* Speaking and Prep & Stories were merged into one "behavioral" competency.
+   Any answer or question still tagged with an old key is read as behavioral,
+   so historical mocks keep scoring correctly even before they are retagged. */
+const COMP_ALIAS = { speaking:"behavioral", stories:"behavioral" };
+function normComp(c){ return COMP_ALIAS[c] || c; }
+
 function mockCompetencyScore(mock, key){
   if(Array.isArray(mock.answers)){
     const rows = mock.answers.filter(a=>a.competency===key && a.score!=null && a.score!=="");

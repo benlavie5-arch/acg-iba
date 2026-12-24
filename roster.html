@@ -314,7 +314,7 @@ function openProfile(id){
     let qlist="";
     if(Array.isArray(m.answers) && m.answers.length){
       const byComp={};
-      m.answers.forEach(a=>{ (byComp[a.competency]=byComp[a.competency]||[]).push(a); });
+      m.answers.forEach(a=>{ const c=normComp(a.competency); (byComp[c]=byComp[c]||[]).push(a); });
       const label=k=>{
         for(const p of Object.values(MODEL)) if(p.subs[k]) return p.subs[k].label;
         return k;

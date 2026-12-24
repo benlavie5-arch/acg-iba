@@ -272,37 +272,37 @@
     {
       "id": "q42",
       "text": "Tell me about yourself",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q43",
       "text": "Why banking?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q44",
       "text": "Tell me about a time you failed",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q45",
       "text": "Walk me through your resume",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q46",
       "text": "Pressure test: convince me you didn't do it",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q47",
       "text": "Why should we take you over someone else?",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
@@ -1136,109 +1136,109 @@
     {
       "id": "q186",
       "text": "Why investment banking and not something else in finance?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q187",
       "text": "Why our firm?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q188",
       "text": "Why this group?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q189",
       "text": "What are your strengths and weaknesses?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q190",
       "text": "Tell me about a time you worked on a team.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q191",
       "text": "Tell me about a time you led something.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q192",
       "text": "Tell me about a time you disagreed with someone.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q193",
       "text": "Tell me about a time you handled a heavy workload.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q194",
       "text": "What's a piece of feedback you received and what did you do with it?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q195",
       "text": "Where do you see yourself in five years?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q196",
       "text": "Why should we pick you?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q197",
       "text": "What questions do you have for me?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q198",
       "text": "Why restructuring, and why here over a bulge bracket?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q199",
       "text": "Pressure test: defend an answer you just gave that I disagree with.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q200",
       "text": "Explain a DCF to someone with no finance background.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q201",
       "text": "You have 60 seconds. Pitch yourself.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q202",
       "text": "I don't think you actually want banking. Convince me.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q203",
       "text": "You got that wrong. Try again.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
@@ -2648,151 +2648,151 @@
     {
       "id": "q438",
       "text": "Walk me through your resume in 90 seconds.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q439",
       "text": "Why finance?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q440",
       "text": "Why this office?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "E"
     },
     {
       "id": "q441",
       "text": "What's the hardest thing you've done?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q442",
       "text": "Tell me about a time you failed and what you changed.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q443",
       "text": "Tell me about a time you had to learn something quickly.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q444",
       "text": "Tell me about a time you managed competing deadlines.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q445",
       "text": "Tell me about a time you persuaded someone.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q446",
       "text": "Tell me about a conflict on a team and how you handled it.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q447",
       "text": "What would your closest friend say is your biggest weakness?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q448",
       "text": "What's something you're proud of that isn't on your resume?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q449",
       "text": "What other firms are you talking to?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q450",
       "text": "If you got an offer here and somewhere better, what would you do?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q451",
       "text": "What do you do outside of school?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q452",
       "text": "What's a book or article that changed how you think?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q453",
       "text": "Why should we take you over someone from a target school?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q454",
       "text": "You transferred schools. Walk me through that decision.",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q455",
       "text": "Your GPA dipped one semester. What happened?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q456",
       "text": "You have no finance internship. Why should we believe you're committed?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q457",
       "text": "What do you think an analyst actually does day to day?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q458",
       "text": "What's the hardest part of this job, and are you ready for it?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q459",
       "text": "It's 2am and you've found an error in a deck going out at 7am. What do you do?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q460",
       "text": "Your VP gives you feedback you think is wrong. What do you do?",
-      "competency": "stories",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q461",
       "text": "Explain what a bank does to a ten-year-old.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q462",
       "text": "Teach me something you know well in two minutes.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
@@ -2822,25 +2822,25 @@
     {
       "id": "q467",
       "text": "I'm going to interrupt you throughout this answer. Keep going.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q468",
       "text": "Sell me this pen.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
       "id": "q469",
       "text": "Give me the 30-second version of your stock pitch.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
       "id": "q470",
       "text": "You don't know the answer. Show me how you'd handle that.",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "H"
     },
     {
@@ -3002,7 +3002,7 @@
     {
       "id": "q497",
       "text": "Pressure test: tell me how you would get away with murder",
-      "competency": "speaking",
+      "competency": "behavioral",
       "difficulty": "M"
     },
     {
