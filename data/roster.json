@@ -1,6 +1,6 @@
 {
-  "version": 38,
-  "updated": "2026-12-24T00:30:59.783Z",
+  "version": 39,
+  "updated": "2026-12-29T23:18:02.870Z",
   "participants": [
     {
       "id": "p_yahil",
@@ -2078,6 +2078,116 @@
       ],
       "id": "m_t6iqxk0",
       "loggedAt": "2026-12-24T00:30:53.065Z"
+    },
+    {
+      "participantId": "p_cx0c3t1",
+      "date": "2026-12-29",
+      "coach": "Ben Lavie",
+      "type": "Full mock",
+      "notes": "",
+      "answers": [
+        {
+          "questionId": "q42",
+          "text": "Tell me about yourself",
+          "competency": "behavioral",
+          "difficulty": "E",
+          "score": 10
+        },
+        {
+          "questionId": "q187",
+          "text": "Why our firm?",
+          "competency": "behavioral",
+          "difficulty": "E",
+          "score": 2.5
+        },
+        {
+          "questionId": "q34",
+          "text": "What's the difference between a bond and a loan?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 5
+        },
+        {
+          "questionId": "q148",
+          "text": "What's duration?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q149",
+          "text": "What's a credit spread, and what widens it?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q379",
+          "text": "What's the difference between Term Loan A and Term Loan B?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 0
+        },
+        {
+          "questionId": "q381",
+          "text": "What's SOFR?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 0
+        },
+        {
+          "questionId": "q383",
+          "text": "What's PIK interest?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 0
+        },
+        {
+          "questionId": "q377",
+          "text": "Who gets paid first, debt or equity?",
+          "competency": "bonds",
+          "difficulty": "E",
+          "score": 7.5
+        },
+        {
+          "questionId": "q150",
+          "text": "What's the difference between investment grade and high yield?",
+          "competency": "bonds",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q387",
+          "text": "What's convexity?",
+          "competency": "bonds",
+          "difficulty": "H",
+          "score": 5
+        },
+        {
+          "questionId": "q105",
+          "text": "Walk me through the steps of a DCF.",
+          "competency": "dcf",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q51",
+          "text": "CPI or PCE - which matters more, and why?",
+          "competency": "market",
+          "difficulty": "M",
+          "score": 10
+        },
+        {
+          "questionId": "q54",
+          "text": "Pitch me a stock",
+          "competency": "market",
+          "difficulty": "H",
+          "score": 7.5
+        }
+      ],
+      "id": "m_o9aynph",
+      "loggedAt": "2026-12-29T23:17:00.784Z",
+      "editedAt": "2026-12-29T23:17:32.314Z"
     }
   ],
   "deleted": {
